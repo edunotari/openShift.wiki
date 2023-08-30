@@ -4,7 +4,7 @@
     Password: developer<br>
 <br>
     oc login -u system:admin<br>
-<br>
+
 ## Access rest API Openshift:
 $ minishift oc-env<br>
 $ eval $(minishift oc-env)<br>
